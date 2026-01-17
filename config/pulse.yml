@@ -1,0 +1,13 @@
+# Laser pulse configuration
+
+# Center wavelength (nm)
+lambda_0_nm: 620.0
+
+# Pulse duration FWHM (fs)
+duration_fs: 50.0
+
+# Peak intensity (W/cm^2)
+# Typical range: 10^15 - 10^17 W/cm^2
+# Warning: Very high intensities (>10^17) may violate non-relativistic approximation
+I_0_Wcm2: 1.0e16
+

@@ -1,0 +1,61 @@
+# atoms.yaml  — minimal inputs for ADK-based stepwise ionization
+# atoms.yaml — full noble gases + Radium
+He:
+  stages:
+    - { q: 0, stage: "He I",  Ip_eV: 24.587389011, config: "1s2", uncertainty_eV: 0.000000025 }
+    - { q: 1, stage: "He II", Ip_eV: 54.4177655282, config: "1s",  uncertainty_eV: 0.0000000010 }
+
+Ne:
+  stages:
+    - { q: 0, stage: "Ne I",   Ip_eV: 21.564541,  config: "1s2.2s2.2p6", uncertainty_eV: 0.000007 }
+    - { q: 1, stage: "Ne II",  Ip_eV: 40.96297,   config: "1s2.2s2.2p5", uncertainty_eV: 0.00004 }
+    - { q: 2, stage: "Ne III", Ip_eV: 63.4233,    config: "1s2.2s2.2p4", uncertainty_eV: 0.0003 }
+    - { q: 3, stage: "Ne IV",  Ip_eV: 97.1900,    config: "1s2.2s2.2p3", uncertainty_eV: 0.0025 }
+    - { q: 4, stage: "Ne V",   Ip_eV: 126.247,    config: "1s2.2s2.2p2", uncertainty_eV: 0.012 }
+    - { q: 5, stage: "Ne VI",  Ip_eV: 157.934,    config: "1s2.2s2.2p",  uncertainty_eV: 0.005 }
+    - { q: 6, stage: "Ne VII", Ip_eV: 207.271,    config: "1s2.2s2",     uncertainty_eV: 0.012 }
+    - { q: 7, stage: "Ne VIII",Ip_eV: 239.0970,   config: "1s2.2s",      uncertainty_eV: 0.0019 }
+
+Ar:
+  stages:
+    - { q: 0, stage: "Ar I",   Ip_eV: 15.7596119, config: "[Ne].3s2.3p6", uncertainty_eV: 0.0000005 }
+    - { q: 1, stage: "Ar II",  Ip_eV: 27.62967,   config: "[Ne].3s2.3p5", uncertainty_eV: 0.00012 }
+    - { q: 2, stage: "Ar III", Ip_eV: 40.735,     config: "[Ne].3s2.3p4", uncertainty_eV: 0.012 }
+    - { q: 3, stage: "Ar IV",  Ip_eV: 59.58,      config: "[Ne].3s2.3p3", uncertainty_eV: 0.18 }
+    - { q: 4, stage: "Ar V",   Ip_eV: 74.84,      config: "[Ne].3s2.3p2", uncertainty_eV: 0.17 }
+    - { q: 5, stage: "Ar VI",  Ip_eV: 91.290,     config: "[Ne].3s2.3p",  uncertainty_eV: 0.010 }
+    - { q: 6, stage: "Ar VII", Ip_eV: 124.41,     config: "[Ne].3s2",     uncertainty_eV: 0.06 }
+    - { q: 7, stage: "Ar VIII",Ip_eV: 143.4567,   config: "[Ne].3s",      uncertainty_eV: 0.0012 }
+
+Kr:
+  stages:
+    - { q: 0, stage: "Kr I",   Ip_eV: 13.9996055, config: "[Ar].3d10.4s2.4p6", uncertainty_eV: 0.0000020 }
+    - { q: 1, stage: "Kr II",  Ip_eV: 24.35984,   config: "[Ar].3d10.4s2.4p5", uncertainty_eV: 0.00012 }
+    - { q: 2, stage: "Kr III", Ip_eV: 35.838,     config: "[Ar].3d10.4s2.4p4", uncertainty_eV: 0.020 }
+    - { q: 3, stage: "Kr IV",  Ip_eV: 50.85,      config: "[Ar].3d10.4s2.4p3", uncertainty_eV: 0.11 }
+    - { q: 4, stage: "Kr V",   Ip_eV: 64.69,      config: "[Ar].3d10.4s2.4p2", uncertainty_eV: 0.20 }
+    - { q: 5, stage: "Kr VI",  Ip_eV: 78.49,      config: "[Ar].3d10.4s2.4p",  uncertainty_eV: 0.20 }
+    - { q: 6, stage: "Kr VII", Ip_eV: 109.13,     config: "[Ar].3d10.4s2",     uncertainty_eV: 0.05 }
+    - { q: 7, stage: "Kr VIII",Ip_eV: 125.802,    config: "[Ar].3d10.4s",      uncertainty_eV: 0.003 }
+
+Xe:
+  stages:
+    - { q: 0, stage: "Xe I",   Ip_eV: 12.1298437, config: "[Cd].5p6",           uncertainty_eV: 0.0000015 }
+    - { q: 1, stage: "Xe II",  Ip_eV: 20.975,     config: "[Cd].5p5",           uncertainty_eV: 0.004 }
+    - { q: 2, stage: "Xe III", Ip_eV: 31.05,      config: "[Cd].5p4",           uncertainty_eV: 0.04 }
+    - { q: 3, stage: "Xe IV",  Ip_eV: 42.20,      config: "[Cd].5p3",           uncertainty_eV: 0.20 }
+    - { q: 4, stage: "Xe V",   Ip_eV: 54.1,       config: "[Cd].5p2",           uncertainty_eV: 0.5 }
+    - { q: 5, stage: "Xe VI",  Ip_eV: 66.703,     config: "[Cd].5p",            uncertainty_eV: 0.007 }
+    - { q: 6, stage: "Xe VII", Ip_eV: 91.6,       config: "[Kr].4d10.5s2",      uncertainty_eV: 0.5 }
+    - { q: 7, stage: "Xe VIII",Ip_eV: 105.9778,   config: "[Kr].4d10.5s",       uncertainty_eV: 0.0025 }
+
+Ra:
+  stages:
+    - { q: 0, stage: "Ra I",   Ip_eV: 5.2784239,  config: "[Rn].7s2",  uncertainty_eV: 0.0000025 }
+    - { q: 1, stage: "Ra II",  Ip_eV: 10.14718,   config: "[Rn].7s",   uncertainty_eV: 0.00006 }
+    - { q: 2, stage: "Ra III", Ip_eV: 31.0,       config: "[Hg].6p6",  uncertainty_eV: 1.6 }
+    - { q: 3, stage: "Ra IV",  Ip_eV: 41.0,       config: "[Hg].6p5",  uncertainty_eV: 1.7 }
+    - { q: 4, stage: "Ra V",   Ip_eV: 52.9,       config: "[Hg].6p4",  uncertainty_eV: 1.9 }
+    - { q: 5, stage: "Ra VI",  Ip_eV: 64.0,       config: "[Hg].6p3",  uncertainty_eV: 2.0 }
+    - { q: 6, stage: "Ra VII", Ip_eV: 82.0,       config: "[Hg].6p2",  uncertainty_eV: 2.0 }
+    - { q: 7, stage: "Ra VIII",Ip_eV: 97.0,       config: "[Hg].6p",   uncertainty_eV: 2.1 }

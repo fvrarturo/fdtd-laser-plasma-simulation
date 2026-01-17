@@ -1,0 +1,37 @@
+# Grid and time stepping configuration
+
+# Spatial step size (m)
+# Should resolve wavelength: dz < lambda_0 / (30-40)
+dz: 2.0e-8  # 20 nm (for 800 nm pulse, ~40 pts/wavelength)
+
+# Domain length (m)
+# Choose consistent with total simulation time (L ≈ c * N_steps * dt)
+L: 2.25e-4  # 0.225 mm so pulse exits within 750 fs
+
+# Time step (s)
+# Must satisfy CFL: c*dt <= dz
+# Typically: dt = dz / (2*c) for safety
+dt: 3.0e-17  # ~0.03 fs
+
+# Number of time steps
+# Pulse duration ~50 fs, plus propagation time
+# To reach 700 fs: 700 fs / 0.03 fs = ~23,333 steps
+# Using 25000 for safety: 25000 * 0.03 fs = 750 fs
+N_steps: 15000
+
+# Boundary condition type: 'PML', 'Mur', or 'periodic'
+boundary_type: PML
+
+# Number of PML cells (if using PML)
+N_pml: 20
+
+# Auto-stop once pulse has crossed domain (fs)
+auto_stop_time_fs: 1200
+
+# Number of cells near the exit to average for transmitted signal
+exit_window_cells: 200
+
+# Output settings
+save_fields: true
+save_plasma: true
+save_interval: 10  # Save every N steps (smaller = more detail, larger files)

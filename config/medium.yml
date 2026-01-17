@@ -1,0 +1,13 @@
+# Medium (gas) configuration
+
+# Gas name: 'He', 'Ne', 'Ar', 'Kr', 'Xe'
+gas_name: Ar
+
+# Initial neutral density (cm^-3)
+# Typical range: 10^17 - 10^19 cm^-3
+n_0_cm3: 1.0e18
+
+# Collision frequency (s^-1)
+# Set to 0 for collisionless plasma (default)
+nu: 0.0
+
