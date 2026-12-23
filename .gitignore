@@ -33,3 +33,4 @@ data/runs/
 
 # HDF5 temporary files
 *.h5.lock
+*.orig
